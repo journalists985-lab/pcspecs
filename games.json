@@ -1,5 +1,22 @@
 [
   {
+    "id": 1757346539470,
+    "name": "тет",
+    "genre": "тт",
+    "year": 2000,
+    "status": "active",
+    "description": "аиаппаиааипа",
+    "min_cpu": "1",
+    "min_ram": 55,
+    "min_gpu": "гтх 1060",
+    "min_storage": 55,
+    "rec_cpu": "амд 9800х3д",
+    "rec_ram": 66,
+    "rec_gpu": "ртх 4600",
+    "rec_storage": 66,
+    "added_date": "2025-09-08"
+  },
+  {
     "id": 1,
     "name": "Starfield",
     "genre": "Sci-Fi RPG",
@@ -12,7 +29,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 2080 / AMD RX 6800 XT",
     "rec_storage": 125,
-    "description": "Космическая RPG от создателей The Elder Scrolls и Fallout",
+    "description": "ÐÐ¾ÑÐ¼Ð¸ÑÐµÑÐºÐ°Ñ RPG Ð¾Ñ ÑÐ¾Ð·Ð´Ð°ÑÐµÐ»ÐµÐ¹ The Elder Scrolls Ð¸ Fallout",
     "added_date": "2025-09-08",
     "status": "active"
   },
@@ -29,14 +46,14 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 1070 / AMD RX 5700 XT",
     "rec_storage": 150,
-    "description": "Эпическая RPG по вселенной Dungeons & Dragons",
+    "description": "Ð­Ð¿Ð¸ÑÐµÑÐºÐ°Ñ RPG Ð¿Ð¾ Ð²ÑÐµÐ»ÐµÐ½Ð½Ð¾Ð¹ Dungeons & Dragons",
     "added_date": "2025-09-07",
     "status": "active"
   },
   {
     "id": 3,
-    "name": "S.T.A.L.K.E.R. 2: Сердце Чернобыля",
-    "genre": "Экшен/Хоррор",
+    "name": "S.T.A.L.K.E.R. 2: Ð¡ÐµÑÐ´ÑÐµ Ð§ÐµÑÐ½Ð¾Ð±ÑÐ»Ñ",
+    "genre": "Ð­ÐºÑÐµÐ½/Ð¥Ð¾ÑÑÐ¾Ñ",
     "year": 2024,
     "min_cpu": "Intel Core i7-7700HQ / AMD Ryzen 5 1600X",
     "min_ram": 8,
@@ -46,7 +63,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA RTX 3070 / AMD RX 6700 XT",
     "rec_storage": 150,
-    "description": "Долгожданное продолжение культовой серии о Зоне отчуждения",
+    "description": "ÐÐ¾Ð»Ð³Ð¾Ð¶Ð´Ð°Ð½Ð½Ð¾Ðµ Ð¿ÑÐ¾Ð´Ð¾Ð»Ð¶ÐµÐ½Ð¸Ðµ ÐºÑÐ»ÑÑÐ¾Ð²Ð¾Ð¹ ÑÐµÑÐ¸Ð¸ Ð¾ ÐÐ¾Ð½Ðµ Ð¾ÑÑÑÐ¶Ð´ÐµÐ½Ð¸Ñ",
     "added_date": "2025-09-06",
     "status": "active"
   },
@@ -63,7 +80,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 1070 / AMD RX Vega 56",
     "rec_storage": 60,
-    "description": "Сложная souls-like RPG в открытом фантастическом мире",
+    "description": "Ð¡Ð»Ð¾Ð¶Ð½Ð°Ñ souls-like RPG Ð² Ð¾ÑÐºÑÑÑÐ¾Ð¼ ÑÐ°Ð½ÑÐ°ÑÑÐ¸ÑÐµÑÐºÐ¾Ð¼ Ð¼Ð¸ÑÐµ",
     "added_date": "2025-09-05",
     "status": "active"
   },
@@ -80,14 +97,14 @@
     "rec_ram": 32,
     "rec_gpu": "NVIDIA RTX 4070 / AMD RX 7800 XT",
     "rec_storage": 100,
-    "description": "Реалистичная средневековая RPG с акцентом на историческую достоверность",
+    "description": "Ð ÐµÐ°Ð»Ð¸ÑÑÐ¸ÑÐ½Ð°Ñ ÑÑÐµÐ´Ð½ÐµÐ²ÐµÐºÐ¾Ð²Ð°Ñ RPG Ñ Ð°ÐºÑÐµÐ½ÑÐ¾Ð¼ Ð½Ð° Ð¸ÑÑÐ¾ÑÐ¸ÑÐµÑÐºÑÑ Ð´Ð¾ÑÑÐ¾Ð²ÐµÑÐ½Ð¾ÑÑÑ",
     "added_date": "2025-09-04",
     "status": "active"
   },
   {
     "id": 6,
     "name": "Monster Hunter Wilds",
-    "genre": "Экшен/Adventure",
+    "genre": "Ð­ÐºÑÐµÐ½/Adventure",
     "year": 2025,
     "min_cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
     "min_ram": 16,
@@ -97,14 +114,14 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA RTX 2060 Super / AMD RX 6600",
     "rec_storage": 75,
-    "description": "Охота на монстров в огромном открытом мире с кооперативом",
+    "description": "ÐÑÐ¾ÑÐ° Ð½Ð° Ð¼Ð¾Ð½ÑÑÑÐ¾Ð² Ð² Ð¾Ð³ÑÐ¾Ð¼Ð½Ð¾Ð¼ Ð¾ÑÐºÑÑÑÐ¾Ð¼ Ð¼Ð¸ÑÐµ Ñ ÐºÐ¾Ð¾Ð¿ÐµÑÐ°ÑÐ¸Ð²Ð¾Ð¼",
     "added_date": "2025-09-03",
     "status": "active"
   },
   {
     "id": 7,
     "name": "Call of Duty: Modern Warfare 3",
-    "genre": "Экшен/Шутер",
+    "genre": "Ð­ÐºÑÐµÐ½/Ð¨ÑÑÐµÑ",
     "year": 2023,
     "min_cpu": "Intel Core i5-6600K / AMD Ryzen 5 1600",
     "min_ram": 12,
@@ -114,14 +131,14 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA RTX 3060 / AMD RX 6600XT",
     "rec_storage": 125,
-    "description": "Новейшая часть легендарной серии военных шутеров",
+    "description": "ÐÐ¾Ð²ÐµÐ¹ÑÐ°Ñ ÑÐ°ÑÑÑ Ð»ÐµÐ³ÐµÐ½Ð´Ð°ÑÐ½Ð¾Ð¹ ÑÐµÑÐ¸Ð¸ Ð²Ð¾ÐµÐ½Ð½ÑÑ ÑÑÑÐµÑÐ¾Ð²",
     "added_date": "2025-09-02",
     "status": "active"
   },
   {
     "id": 8,
     "name": "Cyberpunk 2077",
-    "genre": "Экшен/RPG",
+    "genre": "Ð­ÐºÑÐµÐ½/RPG",
     "year": 2020,
     "min_cpu": "Intel Core i5-3570K / AMD FX-8310",
     "min_ram": 8,
@@ -131,14 +148,14 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA RTX 2060 / AMD Radeon RX 5700 XT",
     "rec_storage": 70,
-    "description": "Футуристическая ролевая игра в открытом мире Найт-Сити",
+    "description": "Ð¤ÑÑÑÑÐ¸ÑÑÐ¸ÑÐµÑÐºÐ°Ñ ÑÐ¾Ð»ÐµÐ²Ð°Ñ Ð¸Ð³ÑÐ° Ð² Ð¾ÑÐºÑÑÑÐ¾Ð¼ Ð¼Ð¸ÑÐµ ÐÐ°Ð¹Ñ-Ð¡Ð¸ÑÐ¸",
     "added_date": "2025-09-01",
     "status": "active"
   },
   {
     "id": 9,
     "name": "Counter-Strike 2",
-    "genre": "FPS/Мультиплеер",
+    "genre": "FPS/ÐÑÐ»ÑÑÐ¸Ð¿Ð»ÐµÐµÑ",
     "year": 2023,
     "min_cpu": "Intel Core i5-2500K / AMD FX-6300",
     "min_ram": 8,
@@ -148,14 +165,14 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA RTX 2070 / AMD RX 6700 XT",
     "rec_storage": 85,
-    "description": "Обновленная версия легендарного тактического шутера",
+    "description": "ÐÐ±Ð½Ð¾Ð²Ð»ÐµÐ½Ð½Ð°Ñ Ð²ÐµÑÑÐ¸Ñ Ð»ÐµÐ³ÐµÐ½Ð´Ð°ÑÐ½Ð¾Ð³Ð¾ ÑÐ°ÐºÑÐ¸ÑÐµÑÐºÐ¾Ð³Ð¾ ÑÑÑÐµÑÐ°",
     "added_date": "2025-08-31",
     "status": "active"
   },
   {
     "id": 10,
     "name": "Microsoft Flight Simulator",
-    "genre": "Симулятор",
+    "genre": "Ð¡Ð¸Ð¼ÑÐ»ÑÑÐ¾Ñ",
     "year": 2020,
     "min_cpu": "Intel Core i5-4460 / AMD Ryzen 3 1200",
     "min_ram": 8,
@@ -165,7 +182,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 970 / AMD Radeon RX 590",
     "rec_storage": 150,
-    "description": "Реалистичный авиационный симулятор с картой всего мира",
+    "description": "Ð ÐµÐ°Ð»Ð¸ÑÑÐ¸ÑÐ½ÑÐ¹ Ð°Ð²Ð¸Ð°ÑÐ¸Ð¾Ð½Ð½ÑÐ¹ ÑÐ¸Ð¼ÑÐ»ÑÑÐ¾Ñ Ñ ÐºÐ°ÑÑÐ¾Ð¹ Ð²ÑÐµÐ³Ð¾ Ð¼Ð¸ÑÐ°",
     "added_date": "2025-08-30",
     "status": "active"
   },
@@ -182,7 +199,7 @@
     "rec_ram": 12,
     "rec_gpu": "NVIDIA GTX 1060 6GB / AMD RX 480 4GB",
     "rec_storage": 150,
-    "description": "Эпический вестерн о последних днях Дикого Запада",
+    "description": "Ð­Ð¿Ð¸ÑÐµÑÐºÐ¸Ð¹ Ð²ÐµÑÑÐµÑÐ½ Ð¾ Ð¿Ð¾ÑÐ»ÐµÐ´Ð½Ð¸Ñ Ð´Ð½ÑÑ ÐÐ¸ÐºÐ¾Ð³Ð¾ ÐÐ°Ð¿Ð°Ð´Ð°",
     "added_date": "2025-08-29",
     "status": "active"
   },
@@ -199,7 +216,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 1060 6GB / AMD RX 580 8GB",
     "rec_storage": 100,
-    "description": "Постапокалиптический мир, где правят роботы-динозавры",
+    "description": "ÐÐ¾ÑÑÐ°Ð¿Ð¾ÐºÐ°Ð»Ð¸Ð¿ÑÐ¸ÑÐµÑÐºÐ¸Ð¹ Ð¼Ð¸Ñ, Ð³Ð´Ðµ Ð¿ÑÐ°Ð²ÑÑ ÑÐ¾Ð±Ð¾ÑÑ-Ð´Ð¸Ð½Ð¾Ð·Ð°Ð²ÑÑ",
     "added_date": "2025-08-28",
     "status": "active"
   },
@@ -216,7 +233,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 1060 6GB / AMD RX 570",
     "rec_storage": 70,
-    "description": "Скандинавские приключения Кратоса и Атрея",
+    "description": "Ð¡ÐºÐ°Ð½Ð´Ð¸Ð½Ð°Ð²ÑÐºÐ¸Ðµ Ð¿ÑÐ¸ÐºÐ»ÑÑÐµÐ½Ð¸Ñ ÐÑÐ°ÑÐ¾ÑÐ° Ð¸ ÐÑÑÐµÑ",
     "added_date": "2025-08-27",
     "status": "active"
   },
@@ -233,7 +250,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 1060 6GB / AMD RX 580 8GB",
     "rec_storage": 75,
-    "description": "Приключения Человека-паука в Нью-Йорке",
+    "description": "ÐÑÐ¸ÐºÐ»ÑÑÐµÐ½Ð¸Ñ Ð§ÐµÐ»Ð¾Ð²ÐµÐºÐ°-Ð¿Ð°ÑÐºÐ° Ð² ÐÑÑ-ÐÐ¾ÑÐºÐµ",
     "added_date": "2025-08-26",
     "status": "active"
   },
@@ -250,7 +267,7 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 1080 Ti / AMD RX 6600 XT",
     "rec_storage": 85,
-    "description": "Приключения в мире Гарри Поттера XIX века",
+    "description": "ÐÑÐ¸ÐºÐ»ÑÑÐµÐ½Ð¸Ñ Ð² Ð¼Ð¸ÑÐµ ÐÐ°ÑÑÐ¸ ÐÐ¾ÑÑÐµÑÐ° XIX Ð²ÐµÐºÐ°",
     "added_date": "2025-08-25",
     "status": "active"
   },
@@ -267,7 +284,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 700 / AMD Radeon R9 200",
     "rec_storage": 4,
-    "description": "Бесконечный мир кубиков для творчества и выживания",
+    "description": "ÐÐµÑÐºÐ¾Ð½ÐµÑÐ½ÑÐ¹ Ð¼Ð¸Ñ ÐºÑÐ±Ð¸ÐºÐ¾Ð² Ð´Ð»Ñ ÑÐ²Ð¾ÑÑÐµÑÑÐ²Ð° Ð¸ Ð²ÑÐ¶Ð¸Ð²Ð°Ð½Ð¸Ñ",
     "added_date": "2025-08-24",
     "status": "active"
   },
@@ -284,7 +301,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 660 2GB / AMD HD 7870 2GB",
     "rec_storage": 72,
-    "description": "Криминальная сага о трех протагонистах в Лос-Сантосе",
+    "description": "ÐÑÐ¸Ð¼Ð¸Ð½Ð°Ð»ÑÐ½Ð°Ñ ÑÐ°Ð³Ð° Ð¾ ÑÑÐµÑ Ð¿ÑÐ¾ÑÐ°Ð³Ð¾Ð½Ð¸ÑÑÐ°Ñ Ð² ÐÐ¾Ñ-Ð¡Ð°Ð½ÑÐ¾ÑÐµ",
     "added_date": "2025-08-23",
     "status": "active"
   },
@@ -301,7 +318,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 960 / AMD R9 280",
     "rec_storage": 26,
-    "description": "Популярная королевская битва с уникальной механикой строительства",
+    "description": "ÐÐ¾Ð¿ÑÐ»ÑÑÐ½Ð°Ñ ÐºÐ¾ÑÐ¾Ð»ÐµÐ²ÑÐºÐ°Ñ Ð±Ð¸ÑÐ²Ð° Ñ ÑÐ½Ð¸ÐºÐ°Ð»ÑÐ½Ð¾Ð¹ Ð¼ÐµÑÐ°Ð½Ð¸ÐºÐ¾Ð¹ ÑÑÑÐ¾Ð¸ÑÐµÐ»ÑÑÑÐ²Ð°",
     "added_date": "2025-08-22",
     "status": "active"
   },
@@ -318,7 +335,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 970 / AMD R9 290",
     "rec_storage": 56,
-    "description": "Командная королевская битва с уникальными легендами",
+    "description": "ÐÐ¾Ð¼Ð°Ð½Ð´Ð½Ð°Ñ ÐºÐ¾ÑÐ¾Ð»ÐµÐ²ÑÐºÐ°Ñ Ð±Ð¸ÑÐ²Ð° Ñ ÑÐ½Ð¸ÐºÐ°Ð»ÑÐ½ÑÐ¼Ð¸ Ð»ÐµÐ³ÐµÐ½Ð´Ð°Ð¼Ð¸",
     "added_date": "2025-08-21",
     "status": "active"
   },
@@ -335,7 +352,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 770 / AMD R9 290",
     "rec_storage": 50,
-    "description": "Эпическая fantasy RPG о ведьмаке Геральте из Ривии",
+    "description": "Ð­Ð¿Ð¸ÑÐµÑÐºÐ°Ñ fantasy RPG Ð¾ Ð²ÐµÐ´ÑÐ¼Ð°ÐºÐµ ÐÐµÑÐ°Ð»ÑÑÐµ Ð¸Ð· Ð Ð¸Ð²Ð¸Ð¸",
     "added_date": "2025-08-20",
     "status": "active"
   },
@@ -352,14 +369,14 @@
     "rec_ram": 16,
     "rec_gpu": "NVIDIA GTX 1060 6GB / AMD RX 580",
     "rec_storage": 75,
-    "description": "Аниме-стилизованная RPG с открытым миром и гача-системой",
+    "description": "ÐÐ½Ð¸Ð¼Ðµ-ÑÑÐ¸Ð»Ð¸Ð·Ð¾Ð²Ð°Ð½Ð½Ð°Ñ RPG Ñ Ð¾ÑÐºÑÑÑÑÐ¼ Ð¼Ð¸ÑÐ¾Ð¼ Ð¸ Ð³Ð°ÑÐ°-ÑÐ¸ÑÑÐµÐ¼Ð¾Ð¹",
     "added_date": "2025-08-19",
     "status": "active"
   },
   {
     "id": 22,
     "name": "World of Tanks",
-    "genre": "MMO/Экшен",
+    "genre": "MMO/Ð­ÐºÑÐµÐ½",
     "year": 2010,
     "min_cpu": "Intel Core 2 Duo 2.5GHz / AMD Athlon II X2",
     "min_ram": 2,
@@ -369,7 +386,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 1060 / AMD RX 580",
     "rec_storage": 65,
-    "description": "Танковые сражения времен Второй мировой войны онлайн",
+    "description": "Ð¢Ð°Ð½ÐºÐ¾Ð²ÑÐµ ÑÑÐ°Ð¶ÐµÐ½Ð¸Ñ Ð²ÑÐµÐ¼ÐµÐ½ ÐÑÐ¾ÑÐ¾Ð¹ Ð¼Ð¸ÑÐ¾Ð²Ð¾Ð¹ Ð²Ð¾Ð¹Ð½Ñ Ð¾Ð½Ð»Ð°Ð¹Ð½",
     "added_date": "2025-08-18",
     "status": "active"
   },
@@ -386,14 +403,14 @@
     "rec_ram": 4,
     "rec_gpu": "NVIDIA GTX 560 / AMD Radeon HD 6950",
     "rec_storage": 16,
-    "description": "Самая популярная MOBA-игра в мире с миллионами игроков",
+    "description": "Ð¡Ð°Ð¼Ð°Ñ Ð¿Ð¾Ð¿ÑÐ»ÑÑÐ½Ð°Ñ MOBA-Ð¸Ð³ÑÐ° Ð² Ð¼Ð¸ÑÐµ Ñ Ð¼Ð¸Ð»Ð»Ð¸Ð¾Ð½Ð°Ð¼Ð¸ Ð¸Ð³ÑÐ¾ÐºÐ¾Ð²",
     "added_date": "2025-08-17",
     "status": "active"
   },
   {
     "id": 24,
     "name": "Valorant",
-    "genre": "FPS/Тактический шутер",
+    "genre": "FPS/Ð¢Ð°ÐºÑÐ¸ÑÐµÑÐºÐ¸Ð¹ ÑÑÑÐµÑ",
     "year": 2020,
     "min_cpu": "Intel Core 2 Duo E8400 / AMD Athlon 200GE",
     "min_ram": 4,
@@ -403,7 +420,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 1050 Ti / AMD Radeon R7 370",
     "rec_storage": 20,
-    "description": "Киберспортивный тактический шутер с уникальными агентами",
+    "description": "ÐÐ¸Ð±ÐµÑÑÐ¿Ð¾ÑÑÐ¸Ð²Ð½ÑÐ¹ ÑÐ°ÐºÑÐ¸ÑÐµÑÐºÐ¸Ð¹ ÑÑÑÐµÑ Ñ ÑÐ½Ð¸ÐºÐ°Ð»ÑÐ½ÑÐ¼Ð¸ Ð°Ð³ÐµÐ½ÑÐ°Ð¼Ð¸",
     "added_date": "2025-08-16",
     "status": "active"
   },
@@ -420,7 +437,7 @@
     "rec_ram": 8,
     "rec_gpu": "NVIDIA GTX 1060 / AMD RX 580",
     "rec_storage": 60,
-    "description": "Популярная многопользовательская онлайн боевая арена",
+    "description": "ÐÐ¾Ð¿ÑÐ»ÑÑÐ½Ð°Ñ Ð¼Ð½Ð¾Ð³Ð¾Ð¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÐµÐ»ÑÑÐºÐ°Ñ Ð¾Ð½Ð»Ð°Ð¹Ð½ Ð±Ð¾ÐµÐ²Ð°Ñ Ð°ÑÐµÐ½Ð°",
     "added_date": "2025-08-15",
     "status": "active"
   }
